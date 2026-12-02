@@ -1,0 +1,5 @@
+# Chatbot project dependencies
+
+openai==3.62.2
+python-dotenv==1.2.4
+tiktoken
